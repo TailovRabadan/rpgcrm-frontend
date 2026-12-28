@@ -1,75 +1,40 @@
-# React + TypeScript + Vite
+# 📖 RPG-CRM — Guild Journal Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Part of the RPG-CRM Full-Stack Ecosystem**  
+> 🔗 **[Backend Repository](https://github.com/TailovRabadan/rpgcrm-backend/tree/master)**
 
-Currently, two official plugins are available:
+Interactive RPG-styled client for **RPG-CRM**, designed as a physical **Guild Journal** with bookmark navigation, raid boss health bars, quest boards, and guild treasury management.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🏗️ System Architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+[ React + TypeScript + Vite ]  ──( REST API + JWT )──>  [ Spring Boot 4 Backend ]  ──>  [ PostgreSQL + Flyway ]
+    (rpgcrm-frontend)                                         (rpgcrm-backend)
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🛠️ Tech Stack
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+* **Framework:** React 19, TypeScript, Vite
+* **HTTP & Auth:** Axios with automatic JWT Bearer interceptor
+* **Design & Typography:** Figma UI/UX Concept, Custom CSS, `Intel One Mono`
 
+---
+
+## 🚀 Quick Start
+
+### 1. Install Dependencies
+```bash
+npm install
 ```
+
+### 2. Start Development Server
+Make sure the [backend service](https://github.com<your-username>/rpgcrm) is running on `http://localhost:8080`, then run:
+```bash
+npm run dev
+```
+
+* **Frontend URL:** `http://localhost:5173`
