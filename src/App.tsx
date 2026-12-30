@@ -35,9 +35,14 @@ export function App() {
       localStorage.setItem('rpgcrm_token', response.data.token);
       setHero(response.data.hero);
     } catch (err: unknown) {
-      const message = axios.isAxiosError(err) ?
-          err.response?.data?.message || err.message : 'Authorization error. Check login and password.';
-      setError(message);
+      if (axios.isAxiosError(err) && err.response?.status === 401){
+        setError('Authorization error. Please try again')
+      }
+      else{
+        const message = axios.isAxiosError(err) ?
+            err.response?.data?.message || err.message : 'Authorization error. Check login and password.';
+            setError(message);
+      }
     } finally {
       setLoading(false);
     }
