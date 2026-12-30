@@ -1,0 +1,106 @@
+.book-background{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    height: 100vh;
+    font-family: 'Intel One Mono', monospace;
+}
+
+.book-binding{
+    display: inline-flex;
+    background-color: #450F02;
+    border-radius: 20px;
+    width: 1200px;
+    height: 750px;
+    box-shadow: -12px 12px 4px rgba(0,0,0,0.4);
+    padding: 40px;
+}
+
+.left-tabs-container{
+    background-color: transparent;
+    width: 140px;
+    height: 100%;
+    margin-left: -140px;
+    padding: 40px 0 40px 65px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.right-tabs-container {
+    background-color: transparent;
+    width: 140px;
+    height: 100%;
+    margin-right: -140px;
+    padding: 40px 65px 40px 0;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+
+.tabs-left{
+    height: 120px;
+    width: 107px;
+    padding-right: 32px;
+    background-color: #9ca3af;
+    border: 0;
+    border-radius: 20px 0 0 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    box-shadow: -12px 12px 8px rgba(0,0,0,0.4);
+    transition: margin-left 0.3s ease;
+}
+
+.tabs-left:hover{
+    margin-left: -20px;
+}
+
+.tabs-span-left{
+    color: #000000;
+    display: inline-block;
+    transform: rotate(-90deg);
+    font-size: 32px;
+    font-family: 'Intel One Mono', monospace;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.tabs-right{
+    height: 120px;
+    width: 107px;
+    padding-left: 32px;
+    background-color: #9ca3af;
+    border: 0;
+    border-radius: 0 20px 20px 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-left: -32px;
+    box-shadow: 12px 12px 8px rgba(0,0,0,0.4);
+    transition: margin-left 0.3s ease;
+}
+
+.tabs-right:hover{
+    margin-left: -12px;
+}
+
+.tabs-span-right{
+    color: #000000;
+    display: inline-block;
+    transform: rotate(90deg);
+    font-size: 32px;
+    font-family: 'Intel One Mono', monospace;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.book-pages{
+    width: 100%;
+    background-color: #FFE5BC;
+    border-radius: 20px;
+    z-index: 1;
+    display: flex;
+}
