@@ -13,11 +13,12 @@ export function BossTab({hero} : BossTabProps){
             <div className="book-left-page">
                 <div className="page-lines">
                     <div className="left-page-text">
-                            <span className="page-title">
-                                Current Boss
-                            </span>
+                        <span className="page-title">
+                            Current Boss
+                        </span>
+                        <span className="boss-title">Boss:  Acknowledge the truth about shit</span>
                         <span className="page-description">
-                            Boss Title \n desctipwenwegnweofm mwoefm m owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfem owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfem owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfem owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfeowemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfewfew  fcvuidvaeybv wefowefm owfmeo
+                            this is description about boss desctipwenwegnweofm mwoefm m owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfem owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfem owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfem owemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfeowemfoewmf fwefwefwefw efew fwe fwe fewf ef wef ewfewfew  fcvuidvaeybv wefowefm owfmeo
                         </span>
                         <div className="health-and-exp-bars">
                             <div className="health-bar-pink">
