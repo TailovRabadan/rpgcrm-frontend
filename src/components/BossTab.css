@@ -32,14 +32,13 @@
 }
 
 .book-right-page{
-    margin:10px;
     width: 520px;
     height: 100%;
     padding: 30px 50px 30px 0;
     display: flex;
+    margin: 10px;
     align-content: center;
     justify-content: left;
-    position: relative;
 }
 
 .page-title{
@@ -65,7 +64,156 @@
     line-height: 40px;
     font-size: 20px;
     text-align: left;
-    padding-left: 20px;
-    padding-top: 5px;
+    padding: 5px 10px 0 20px;
     max-height: 440px;
+}
+.health-and-exp-bars{
+    display: flex;
+    justify-content: space-around;
+    height: 50px;
+    margin-top: -22px;
+    width: 100%;
+}
+
+.health-bar-pink{
+    display: flex;
+    position: relative;
+    width: 200px;
+    height: 40px;
+    justify-content: left;
+    align-items: center;
+    background-color: #FF9E9E;
+}
+
+.health-bar-red{
+    display: flex;
+    position: absolute;
+    width: 75%;
+    height: 40px;
+    z-index: 1;
+    background-color: #DE4C4C;
+}
+
+.health-bar-text{
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    font-size: 28px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.exp-bar{
+    display: flex;
+    width: 200px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    background-color: #85ACF8;
+}
+
+.exp-bar-text{
+    width: 100%;
+    height: 40px;
+    font-size: 28px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boss-reward-line{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.boss-reward-text{
+
+    font-size: 28px;
+    font-weight: 700;
+    color: #000000
+}
+
+.boss-reward-amount{
+    width: 220px;
+    line-height: 30px;
+    height: 100%;
+    font-size: 28px;
+    text-wrap: wrap;
+    word-wrap: break-word;
+    font-weight: 700;
+    color: #C16100
+}
+
+.right-page{
+    width: 520px;
+    height: 100%;
+    padding: 30px 50px 30px 0;
+    display: flex;
+    margin: 10px;
+    align-content: center;
+    justify-content: left;
+}
+
+.right-page-text{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.right-page-title{
+    display: flex;
+    font-size: 32px;
+    font-weight: 700;
+    color: #000000;
+    height: 40px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-page-leaderboard{
+    width: 100%;
+    height: 440px;
+    max-height: 440px;
+    font-size: 32px;
+    font-family: 'Intel One Mono', monospace;
+    font-weight: 600;
+    color: #000000;
+    line-height: 40px;
+    text-align: justify;
+    text-align-last: justify;
+    padding:0 20px 0 20px ;
+}
+
+.right-page-contribution{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    height: 80px;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-page-title-text{
+
+}
+
+.right-page-leaderboard-text{
+
+}
+
+.right-page-contribution-text{
+    height: 40px;
+    font-size: 32px;
+    font-family: 'Intel One Mono', monospace;
+    font-weight: 600;
+    color: #000000;
+    line-height: 40px;
 }

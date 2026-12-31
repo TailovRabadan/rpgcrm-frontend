@@ -30,7 +30,7 @@ export function GuildBook({hero, onLogout}: GuildBookProps){
                         <span className="tabs-span-left">Guild</span>
                     </button>
                 </div>
-                <div className="book-pages">
+                <div className="book-pages" key="mainFrame">
                     {activeTab === 'boss' && <BossTab hero={hero}/>}
                 </div>
                 <div className="right-tabs-container">
